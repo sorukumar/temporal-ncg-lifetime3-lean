@@ -25,15 +25,20 @@ project:
     exact equivalence bridge from our NE definitions to the numerical agent cost
     function |S_u| + C * |T \ R_{G(s)}(u)| for every penalty C > |S_u|.
   authors:
-    - "Saurabh Kumar"
+    - name: "Saurabh Kumar"
+      github: "sorukumar"
+      orcid: "0009-0004-7944-3492"
   responsible_maintainers:
-    - "Saurabh Kumar"
+    - name: "Saurabh Kumar"
+      github: "sorukumar"
+      orcid: "0009-0004-7944-3492"
   license: "Apache-2.0"
 
 sources:
   - title: "Pure Nash Equilibrium Existence and Price of Stability for Lifetime-3 Temporal Network Creation Games (original proof and Lean 4 formalization)"
     authors:
-      - "Saurabh Kumar"
+      - name: "Saurabh Kumar"
+        orcid: "0009-0004-7944-3492"
     type: "original-proof"
     relationship: "other"
     note: >-
