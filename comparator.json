@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TemporalNCG.three_layer_trichotomy",
+    "TemporalNCG.exists_ne_lifetime_three",
+    "TemporalNCG.terminalSpanner_card_ge",
+    "TemporalNCG.pos_bound_lifetime_three",
+    "TemporalNCG.spanning_tree_iff_layer_connected",
+    "TemporalNCG.min_edge_nonterminal_elimination",
+    "TemporalNCG.isLocalNE_minimizes_agentCost",
+    "TemporalNCG.isGlobalNE_minimizes_agentCost"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
