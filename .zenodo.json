@@ -1,0 +1,21 @@
+{
+  "title": "Pure Nash Equilibrium Existence and Price of Stability for Lifetime-3 Temporal Network Creation Games (Lean 4 Formalization)",
+  "description": "Machine-checked Lean 4 proof establishing unconditional existence of Pure Nash Equilibria and a universal Price of Stability bound strictly below 2 for all finite complete (simple or multi-label) Temporal Network Creation Games with lifetime at most 3 and arbitrary nonempty terminal sets, simultaneously in both the local and global edge-buying models.",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Kumar, Saurabh",
+      "orcid": "0009-0004-7944-3492"
+    }
+  ],
+  "keywords": [
+    "Temporal Network Creation Games",
+    "Pure Nash Equilibrium",
+    "Price of Stability",
+    "Lean 4",
+    "Formal Verification",
+    "Algorithmic Game Theory",
+    "Mathlib"
+  ]
+}
